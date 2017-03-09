@@ -18,7 +18,7 @@ Basic Air Data Project have his roots in a series of practical experiences with 
 
 ###Calibration and data reduction
 * [Static Calibration](https://github.com/BasicAirData/StaticPitotCalibrator)
-* In-flight Calibration
+* [In-flight Calibration](https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20100002809.pdf)
 
 ###Documentation
 * [Assembly tutorial](http://www.basicairdata.eu/projects/airdatacomputer/amaranth-i2-assembly-tutorial/)
