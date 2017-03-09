@@ -26,7 +26,7 @@ Basic Air Data Project have his roots in a series of practical experiences with 
 
 ###Enclosure 
 
-* 3D Open, free format
+* 3D Open, free editable format. Enclosure should be 3D printed.
 
 ###Software
 
