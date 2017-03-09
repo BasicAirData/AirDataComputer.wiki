@@ -33,11 +33,3 @@ Basic Air Data Project have his roots in a series of practical experiences with 
 * Firmware
 * Android 
 * On line DB
-
-###Translation/Proofreading
-
-* Android Application
-* Website contents
-
-
-
