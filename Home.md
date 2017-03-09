@@ -2,10 +2,10 @@
 ![ADC Amaranth i2](http://www.basicairdata.eu/wp-content/gallery/amaranth-i2-updated-pictures/IMGP5062.jpg)
 ##What is Basic Air Data computer?
 The basic air data computer, ADC, uses data from different sensors, for example, pressure sensors and temperature sensors to derivate air data. On a plane that can be outside air temperature and true airspeed. ADC has used also in nonflight-related applications, a [shortlist here](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/applications.md). In such applications, the ADC can calculate air physics parameters, air speed, and flow rate.
-Many prototypes have been manufactured.
+Many prototypes have been manufactured. The project is open and based on free contributions.
 
 ##Current status
-We have sure notice of only a few ADCs built following basic air data design. Much more people is using basic air data probes. Our challenge is to provide a DIY oriented designs with remarkable accuracy.
+We have sure notice of only a few ADCs built following basic air data design. Some people is using basic air data probes. Our challenge is to provide a DIY oriented designs with remarkable accuracy.
 
 ##Basic Air Data project Intro
 Basic Air Data Project have his roots in a series of practical experiences with different kinds of air data probes. Flying platforms were small RC, hobby grade planes, and helicopters; we go back to 2005. The original genuine objective was the measurement of true airspeed, the angle of attack, and the angle of sideslip. Initially, the probes were built with brass piping, BIC pens, and every commonly available raw material. As time passed the probes evolved and calibration methods too. After a while, the project entered a phase of knowledge transfer. A handful of people jumped into the project and started a programmatical to publish and reorder material about air data measurement.
