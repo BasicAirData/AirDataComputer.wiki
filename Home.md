@@ -17,7 +17,7 @@ Basic Air Data Project have his roots in a series of practical experiences with 
 * Requirements
 
 ###Calibration and data reduction
-* Static Calibration
+* [Static Calibration](https://github.com/BasicAirData/StaticPitotCalibrator)
 * In-flight Calibration
 
 ###Documentation
