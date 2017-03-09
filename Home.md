@@ -24,8 +24,8 @@ Basic Air Data Project have his roots in a series of practical experiences with 
 * [Assembly tutorial](http://www.basicairdata.eu/projects/airdatacomputer/amaranth-i2-assembly-tutorial/)
 * Software
 
-###Enclosure 
-* [The enclosure is 3D printed](https://github.com/BasicAirData/AirDataComputer/wiki/Enclosure)
+###[Enclosure](https://github.com/BasicAirData/AirDataComputer/wiki/Enclosure)
+* The enclosure is 3D printed
 * There is a need for a conversion to a 3D Open, free editable format 
 
 ###Software
