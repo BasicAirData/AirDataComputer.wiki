@@ -25,8 +25,8 @@ Basic Air Data Project have his roots in a series of practical experiences with 
 * Software
 
 ###Enclosure 
-
-* 3D Open, free editable format. The enclosure should be 3D printed.
+* [The enclosure is 3D printed](https://github.com/BasicAirData/AirDataComputer/wiki/Enclosure)
+* There is a need for a conversion to a 3D Open, free editable format 
 
 ###Software
 
