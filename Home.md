@@ -27,16 +27,16 @@ Basic Air Data Project have his roots in a series of practical experiences with 
 
 * 3D Open, free format
 
-Software
+###Software
 
-Firmware
-Android 
-JAVA EE
+* Firmware
+* Android 
+* JAVA EE
 
-Translation/Proofreading
+###Translation/Proofreading
 
-Android Application
-Website contents
+* Android Application
+* Website contents
 
 
 
