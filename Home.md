@@ -22,11 +22,11 @@ Basic Air Data Project have his roots in a series of practical experiences with 
 
 ###Documentation
 * [Assembly tutorial](http://www.basicairdata.eu/projects/airdatacomputer/amaranth-i2-assembly-tutorial/)
-* Sofware
+* Software
 
 ###Enclosure 
 
-* 3D Open, free editable format. Enclosure should be 3D printed.
+* 3D Open, free editable format. The enclosure should be 3D printed.
 
 ###Software
 
