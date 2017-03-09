@@ -1,5 +1,4 @@
 #Air Data Computer, Basic Air Data Project
-Right now the wiki is just and idea, we will see how will evolve with time. [Be in the loop, participate to the Wiki! :-)](http://www.basicairdata.eu/join/)
 ##What is Basic Air Data computer?
 The basic air data computer, ADC, uses data from different sensors, for example, pressure sensors and temperature sensors to derivate air data. On a plane that can be outside air temperature and true airspeed. ADC has used also in nonflight-related applications, a [shortlist here](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/applications.md). In such applications, the ADC can calculate air physics parameters, air speed, and flow rate.
 Many prototypes have been manufactured.
