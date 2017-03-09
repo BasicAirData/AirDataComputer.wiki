@@ -25,11 +25,5 @@ Basic Air Data Project have his roots in a series of practical experiences with 
 * Software
 
 ###[Enclosure](https://github.com/BasicAirData/AirDataComputer/wiki/Enclosure)
-* The enclosure is 3D printed
-* There is a need for a conversion to a 3D Open, free editable format 
 
 ###[Software](https://github.com/BasicAirData/AirDataComputer/wiki/Software)
-
-* Firmware
-* Android 
-* On line DB
