@@ -1,3 +1,6 @@
+* The enclosure is 3D printed
+* There is a need for a conversion to a 3D Open, free editable format 
+
 ##Amaranth i2 Enclosure 3D Model
 [201 - Case Front i2.stl](https://github.com/BasicAirData/AirDataComputer/blob/master/Hardware/Amaranthi2/Enclosure/201%20-%20Case%20Front%20i2.stl)
 
