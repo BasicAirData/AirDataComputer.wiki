@@ -32,7 +32,7 @@ Basic Air Data Project have his roots in a series of practical experiences with 
 
 * Firmware
 * Android 
-* JAVA EE
+* On line DB
 
 ###Translation/Proofreading
 
