@@ -27,3 +27,4 @@ Basic Air Data Project have his roots in a series of practical experiences with 
 ###[Enclosure](https://github.com/BasicAirData/AirDataComputer/wiki/Enclosure)
 
 ###[Software](https://github.com/BasicAirData/AirDataComputer/wiki/Software)
+###[Support](https://github.com/BasicAirData/AirDataComputer/wiki/Support)
