@@ -20,6 +20,7 @@ Basic Air Data Project have his roots in a series of practical experiences with 
 ###Calibration and data reduction
 * [Static Calibration](https://github.com/BasicAirData/StaticPitotCalibrator)
 * [In-flight Calibration](https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20100002809.pdf)
+* [Data Reduction Interface](https://github.com/BasicAirData/datareductioninterface)
 
 ###[Communication](https://github.com/BasicAirData/AirDataComputer/wiki/Communication)
 
