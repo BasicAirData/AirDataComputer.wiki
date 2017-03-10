@@ -1,2 +1,2 @@
 ##Support
-Here we should collect any eventually uncategorizable content ... 
+Here we should collect any auxiliary content. 
