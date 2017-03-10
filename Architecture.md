@@ -5,4 +5,4 @@
 ![Current layout](http://www.basicairdata.eu/wp-content/uploads/2016/07/Amaranth-i2-Schematic-1024x724.jpg)
 
 #Open Issues
-[Issue](https://github.com/BasicAirData/AirDataComputer/issues/40)
+[Convert ADC enclosure drawing files to convenient open standard](https://github.com/BasicAirData/AirDataComputer/issues/40)
