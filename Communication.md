@@ -1,3 +1,6 @@
+###Communication format of the unit
+[Odf file](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/Documentation/ADC%20Common%20Message%20Set.odt)
+
 BasicAirData – Air Data Computer
 
 Communication Protocol - Common Message Set
@@ -318,6 +321,4 @@ Example: (20 Hz)
 
 $DFA,20
 
-###Communication format of the unit
-[Odf file](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/Documentation/ADC%20Common%20Message%20Set.odt)
 
