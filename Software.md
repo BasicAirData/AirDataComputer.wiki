@@ -3,8 +3,10 @@ A suite of software is needed to handle with comfort all the required functional
 
 * [Firmware](https://github.com/BasicAirData/AirDataComputer/wiki/Firmware)
 * Android 
-* On line DB
+* Online DB
 
 The [Firmware](https://en.wikipedia.org/wiki/Firmware) is the code that should run on every ADC. That includes all the basic operating and test functions. In our case, the firmware is built for a Teensy 3.1/3.2 microcontroller. The development IDE is the same used by Arduino.
 
 Android software category includes everything needed to manage the ADC [from an Android Bluetooth-enabled device](https://www.youtube.com/watch?v=QlHsClW4r4Q). A [Bluetooth Helper library](https://github.com/BasicAirData/BluetoothHelper) has been developed on purpose.
+
+Online DB indicates the possibility to use a database over the internet for the Android support applications.
