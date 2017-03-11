@@ -1,3 +1,5 @@
+##ToDo
+Complete firmware specs
 ##Firmware
 [Use Case Communication](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=UC1.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2FBasicAirData%2FAirDataComputer%2Fmaster%2FDiagram%2FUC1.xml)
 ![Use Case Communication](https://github.com/BasicAirData/AirDataComputer/blob/master/Diagram/UC1.png)
