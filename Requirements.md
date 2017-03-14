@@ -1,11 +1,11 @@
-##Design Requirements
+## Design Requirements
 Requirements design phase for Amaranth i2 is closed, here below you find the reference configuration.
 
 [Software Definition](https://github.com/BasicAirData/AirDataComputer/wiki/Software)
 
 [Now is time to set objectives for the future releases!](https://github.com/BasicAirData/AirDataComputer/wiki/Requirements,-Work-in-Progress)
 
-##Reference Configuration
+## Reference Configuration
 
 Since it is possible to change some characteristic of the unit selecting different hardware, we propose a reference configuration. The reference configuration will have the following characteristics.
 
