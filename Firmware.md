@@ -26,6 +26,6 @@ Complete firmware specs, complete firmware :-)
 
 ![Compute Air Data](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/Documentation/firmware/Diagram/Compute%20Air%20Data.jpg)
 
-[Configuration](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Configuration.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2FBasicAirData%2FAirDataComputer%2Fmaster%2FDiagram%2FConfiguration.xml)
+[Configuration](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Configuration.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2FBasicAirData%2FAirDataComputer%2Fmaster%2FSoftware%2FDocumentation%2Ffirmware%2FDiagram%2FConfiguration.xml)
 
 ![Configuration](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/Documentation/firmware/Diagram/Configuration.jpg)
