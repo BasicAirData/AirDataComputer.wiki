@@ -18,7 +18,7 @@ Complete firmware specs, complete firmware :-)
 
 ![Acquire Sensors Data](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/Documentation/firmware/Diagram/Acquire%20Sensors%20Data.jpg)
 
-[Store Data Activity](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Acquire%20Sensors%20Data.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2FBasicAirData%2FAirDataComputer%2Fmaster%2FDiagram%2FAcquire%2520Sensors%2520Data.xml)
+[Store Data Activity](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Store%20Data.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2FBasicAirData%2FAirDataComputer%2Fmaster%2FSoftware%2FDocumentation%2Ffirmware%2FDiagram%2FStore%2520Data.xml)
 
 ![Store Data](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/Documentation/firmware/Diagram/Store%20Data.jpg)
 
