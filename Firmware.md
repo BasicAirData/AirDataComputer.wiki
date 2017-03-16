@@ -6,7 +6,7 @@ Complete firmware specs, complete firmware :-)
 
 ![Use Case Receive Data Periodically](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/Documentation/firmware/Diagram/Receive%20Data%20Periodically.jpg)
 
-[Use Case Configuration](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Use%20Case%20Configuration.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2FBasicAirData%2FAirDataComputer%2Fmaster%2FDiagram%2FUse%2520Case%2520Configuration.xml)
+[Use Case Configuration](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Use%20Case%20Configuration.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2FBasicAirData%2FAirDataComputer%2Fmaster%2FSoftware%2FDocumentation%2Ffirmware%2FDiagram%2FUse%2520Case%2520Configuration.xml)
 
 ![Use Case Configuration](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/Documentation/firmware/Diagram/Use%20Case%20Configuration.jpg)
 
