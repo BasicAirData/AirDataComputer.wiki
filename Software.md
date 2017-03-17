@@ -13,4 +13,4 @@ Online DB indicates the possibility to use a database over the internet for the 
 
 ### Built test & Unit testing
 Continue integration [with Travis service](https://travis-ci.org/BasicAirData/AirDataComputer/builds)
-The [unit testing](https://en.wikipedia.org/wiki/Unit_testing) is now "hand made" on local PC. New test cases and suggestions are welcome, integration with Travis will follow.
+The [unit testing](https://en.wikipedia.org/wiki/Unit_testing) is now "hand made" on local PC. New test cases and suggestions are welcome, integration with Travis will follow (see [issue #43](https://github.com/BasicAirData/AirDataComputer/issues/43))
