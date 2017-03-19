@@ -1,6 +1,6 @@
 ## ToDo
 
-Complete communication format definition and library, current release is a work in progress.
+Release communication format definition and library, the current release is a work in progress.
 
 ## Communication format of the unit
 
