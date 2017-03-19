@@ -14,7 +14,7 @@ Basic Air Data Project have his roots in a series of practical experiences with 
 ## Macro Topics 
 
 ### Air Data Computer
-* [Applications](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/applications.md)
+* [Basic Applications](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/applications.md)
 * [Architecture](https://github.com/BasicAirData/AirDataComputer/wiki/Architecture)
 * [Requirements](https://github.com/BasicAirData/AirDataComputer/wiki/Requirements)
 
