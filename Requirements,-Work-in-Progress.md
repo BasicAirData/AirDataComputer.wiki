@@ -60,6 +60,7 @@ Push-in fittings.
 ##### Power
 
 Battery powered or powered through USB.
+
 Data transmission current drain under 80 mA.
 
 ##### Over all cost
