@@ -2,7 +2,7 @@
 [Mailing list is the best way to interact](http://vps139588.ovh.net/cgi-bin/mailman/listinfo/basicairdata).
 Design Requirements lead the development of a project, we are open to new suggestions and new feature requirements. We will post our team requirements as we proceed. Comments are welcome.
 
-## Goal of Air Data Computer
+## Goal of Air Data Computer design
 
 The design should be DIY oriented and the unit should be reconfigurable to be able to cope with multiple basic applications. We should decrease further the work needed to build a unit. The requirements will be grouped here below ordered by application type as they pop up. Check this list of [basic applications](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/applications.md).
 
