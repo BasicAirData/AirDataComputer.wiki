@@ -39,11 +39,9 @@ SD card on board
 
 ##### Interface requirements
 
-The unit should be fully capable of operating in stand-alone mode. Configuration and data download is possible via a wireless link.
-
-The unit should be connectable to Android-based devices.
-
-The unit data should be integrated seamlessly with GPS Logger app data.
+* The unit should be fully capable of operating in stand-alone mode. Configuration and data download is possible via a wireless link.
+* The unit should be connectable to Android-based devices.
+* The unit data should be integrated seamlessly with GPS Logger app data.
 
 ##### Pneumatic connection
 
@@ -51,9 +49,8 @@ Push-in fittings.
 
 ##### Power
 
-Battery powered or powered through USB.
-
-Data transmission current drain under 80 mA.
+* Battery powered or powered through USB.
+* Data transmission current drain under 80 mA.
 
 ##### Over all cost
 
