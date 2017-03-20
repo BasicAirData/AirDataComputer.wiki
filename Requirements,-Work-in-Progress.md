@@ -53,6 +53,10 @@ The unit should be connectable to Android-based devices.
 
 The unit data should be integrated seamlessly with GPS Logger app data.
 
+##### Pneumatic connection
+
+Push-in fittings.
+
 ##### Over all cost
 
 100 Eur
