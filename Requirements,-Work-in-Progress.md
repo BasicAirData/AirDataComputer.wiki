@@ -23,7 +23,7 @@ The design should be DIY oriented and the unit should be reconfigurable to be ab
 * Airspeed, the reference range is 20 to 200 km/h (5.5 to 55 m/s).
 Required accuracy is better than 0.5 m/s at 5.5 m/s.
 * To calculate the true air speed the measurement of outside temperature and static pressure are necessary. The static pressure will be used also to calculate the barometric altitude. Barometric altitude error should be 0.5 m at sea level.
-* Necessary sensors: 1x Differential pressure sensor (102 Pa to 1850 Pa) - 1x Absolute pressure  sensor (110000 Pa to 63000 Pa, to accommodate -800 MSL to 4000 MSL) - 1x External temperature sensor (-25°C 60°C). Accuracy 0.5 degree Kelvin
+* Necessary sensors: 1x Differential pressure sensor (102 Pa to 1850 Pa) - 1x Absolute pressure  sensor (110000 Pa to 63000 Pa, to accommodate -800 MSL to 4000 MSL) - 1x External temperature sensor (-25°C to 60°C). Accuracy 0.5 degree Kelvin
 
 ##### Weight 
 
