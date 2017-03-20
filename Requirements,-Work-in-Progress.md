@@ -12,7 +12,7 @@ The design should be DIY oriented and the unit should be reconfigurable to be ab
 
 ##### Special requirements
 
-* Sensors should be pluggable. That will be useful for sensor calibration and replacement. Sensors substitution enable the unit to handle higher air speeds ranges or to achieve better accuracy.
+* Sensors should be pluggable. That will be useful for sensor calibration and replacement. Sensors substitution can be used to handle custom airspeed ranges or to achieve better accuracy.
 *  Mounting tabs compatible with RC servo mounts.
 * Pitot-static probe should be Basic Air Data type
 * Printed Circuit board design open and free
