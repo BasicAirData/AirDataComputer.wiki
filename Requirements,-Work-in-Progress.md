@@ -50,7 +50,7 @@ Push-in fittings or simple nipple connection. User selectable.
 ##### Power
 
 * Battery powered or powered through USB.
-* Data transmission current drain under 80 mA.
+* Current drain in worst case scenario about 80 mA.
 
 ##### Over all cost
 
