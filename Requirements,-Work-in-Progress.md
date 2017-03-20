@@ -31,7 +31,7 @@ Under 40 grams.
 
 ##### Dimensions
 
-It is better a slender shape.  Let's say 60x35x20 mm.
+It is better a slender shape, mainly to fit into airframes.  Let's say 60x35x20 mm.
 
 ##### On board memory and log
 
