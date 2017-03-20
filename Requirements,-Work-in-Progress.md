@@ -4,7 +4,7 @@ Design Requirements lead the development of a project, we are open to new sugges
 
 ## Goal of ADC
 
-To cover the requirements for [basic applications](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/applications.md) minimizing time and money usage for the unit assembly. The design should be DIY oriented and the unit should be reconfigurable to be able to cope with multiple basic applications. The requirements will be grouped here below ordered by application type as they pop up.
+The design should be DIY oriented and the unit should be reconfigurable to be able to cope with multiple basic applications. The requirements will be grouped here below ordered by application type as they pop up. Check this list of [basic applications](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/applications.md).
 
 ### RC/Miniature aircraft/Telemetry/Airborne/Bicycle
 
