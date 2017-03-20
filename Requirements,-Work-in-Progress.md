@@ -1,4 +1,68 @@
 ## Requirements for the next release of ADC, work in progress
 [Mailing list](http://vps139588.ovh.net/cgi-bin/mailman/listinfo/basicairdata).
-## ToDo
-Find a system to submit requirements on the wiki. Evaluate a viable requirements format.
+Design Requirements lead the development of a project, we are open to new suggestions and new feature requirements. We will post our team requirements as we proceed. Comments and argumentation are welcome.
+
+## Goal of ADC
+
+Cover the requirements for [basic applications](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/applications.md) minimizing time and money usage for the unit assembly. The design should be DIY oriented and the unit should be reconfigurable to be able to cope with multiple basic applications. The requirements will be grouped here below ordered by application type as they pop up.
+
+### RC/Miniature aircraft/Telemetry/Airborne/Bicycle
+
+#### 1. True air speed measurement
+
+##### Special requirements
+
+* Sensors should be pluggable. That will be useful for sensor calibration and replacement.
+*  Mounting tabs compatible with RC servo mounts.
+* Pitot-static probe should be Basic Air Data type
+* Printed Circuit board design open and free
+* Enclosure 3D model open and free
+
+##### Measurements required
+
+* Airspeed, the reference range is 20 to 200 km/h (5.5 to 55 m/s).
+Required accuracy is better than 0.5 m/s at 5.5 m/s.
+
+Sensors substitution enable the unit to handle higher air speeds ranges or to achieve better accuracy.
+
+* To calculate the true air speed the measurement of outside temperature and static pressure are necessary. The static pressure will be used also to calculate the barometric altitude. Barometric altitude error should be 0.5 m at sea level.
+
+1x Differential pressure sensor (102 Pa to 1850 Pa)
+1x Absolute pressure  sensor (110000 Pa to 63000 Pa, to accomodate -800 MSL to 4000 MSL)
+1x External temperature sensor. Accuracy 0.5 degree Kelvin
+
+##### Weight 
+
+Under 40 grams.
+
+##### Dimensions
+
+It is better a slender shape.  Let's say 60x35x20 mm.
+
+##### On board memory and log
+
+SD card on board
+
+##### Interface requirements
+
+The unit should be fully capable of operating in stand-alone mode. Configuration and data download is possible via a wireless link.
+
+The unit should be connectable to Android-based devices.
+The unit data should be integrated seamlessly with GPS Logger app data.
+
+##### Over all cost
+
+100 Eur
+
+#### 2. Bicycle Logger
+
+##### Measurements required 
+
+Airspeed range 10 to 80 km /h.
+
+#### 3. Heating, Ventilation, & Air Conditioning
+
+##### Measurements required 
+
+Airspeed within piping. Range 0.5 to 4 m/s.
+Flow rate calculation
