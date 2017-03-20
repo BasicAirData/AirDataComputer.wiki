@@ -6,6 +6,10 @@ Design Requirements lead the development of a project, we are open to new sugges
 
 The design should be DIY oriented and the unit should be reconfigurable to be able to cope with multiple basic applications. The requirements will be grouped here below ordered by application type as they pop up. Check this list of [basic applications](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/applications.md).
 
+## General layout
+
+The ADC will be connected with two pneumatic connections to a pitot-static probe. Outside temperature sensor will be secured to the ADC with a removable connector. Power will be supplied by a battery or by a USB cable. Communication is provided via USB link or by a Bluetooth connection.
+
 ### RC/Miniature aircraft/Telemetry/Airborne/Bicycle
 
 #### 1. True air speed measurement
@@ -23,7 +27,7 @@ The design should be DIY oriented and the unit should be reconfigurable to be ab
 * Airspeed, the reference range is 20 to 200 km/h (5.5 to 55 m/s).
 Required accuracy is better than 0.5 m/s at 5.5 m/s.
 * To calculate the true air speed the measurement of outside temperature and static pressure are necessary. The static pressure will be used also to calculate the barometric altitude. Barometric altitude error should be 0.5 m at sea level.
-* Necessary sensors: 1x Differential pressure sensor (102 Pa to 1850 Pa) - 1x Absolute pressure  sensor (110000 Pa to 63000 Pa, to accommodate -800 MSL to 4000 MSL) - 1x External temperature sensor (-25°C to 60°C). Accuracy 0.5 degree Kelvin
+* Necessary sensors: 1x Differential pressure sensor (102 Pa to 1850 Pa) - 1x Absolute pressure  sensor (110000 Pa to 63000 Pa, to accommodate -800 MSL to 4000 MSL) - 1x External temperature sensor (-25°C to 60°C). Accuracy 0.5 degree Kelvin (is that [one](http://www.watterott.com/media/files_public/nrftibihkd/TMP35_36_37.pdf) ok?)
 
 ##### Weight 
 
