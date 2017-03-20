@@ -8,7 +8,7 @@ The design should be DIY oriented and the unit should be reconfigurable to be ab
 
 ## General layout
 
-The ADC will be connected with two pneumatic connections to a pitot-static probe. Outside temperature sensor will be secured to the ADC with a removable connector. Power will be supplied by a battery or by a USB cable. Communication is provided via USB link or by a Bluetooth connection. All the sensor data computation will be carried out within the onboard MCU.
+The ADC will be connected with two pneumatic connections to a pitot-static probe. Outside temperature sensor will be secured to the ADC with a removable connector. Power will be supplied by a battery or by a USB cable. Communication is provided via USB link or by a Bluetooth connection. All the sensor data computation will be carried out within the onboard MCU. The unit can save data on a SD board.
 
 ### RC/Miniature aircraft/Telemetry/Airborne/Bicycle
 
