@@ -27,11 +27,10 @@ Sensors substitution enable the unit to handle higher air speeds ranges or to ac
 
 * To calculate the true air speed the measurement of outside temperature and static pressure are necessary. The static pressure will be used also to calculate the barometric altitude. Barometric altitude error should be 0.5 m at sea level.
 
-1x Differential pressure sensor (102 Pa to 1850 Pa)
-
-1x Absolute pressure  sensor (110000 Pa to 63000 Pa, to accomodate -800 MSL to 4000 MSL)
-
-1x External temperature sensor. Accuracy 0.5 degree Kelvin
+* Necessary sensors
+** 1x Differential pressure sensor (102 Pa to 1850 Pa)
+** 1x Absolute pressure  sensor (110000 Pa to 63000 Pa, to accommodate -800 MSL to 4000 MSL)
+** 1x External temperature sensor. Accuracy 0.5 degree Kelvin
 
 ##### Weight 
 
