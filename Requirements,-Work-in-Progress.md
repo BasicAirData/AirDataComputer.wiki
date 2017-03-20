@@ -1,5 +1,5 @@
 ## Requirements for the next release of ADC, work in progress
-[Mailing list](http://vps139588.ovh.net/cgi-bin/mailman/listinfo/basicairdata).
+[Mailing list is the best way to interact](http://vps139588.ovh.net/cgi-bin/mailman/listinfo/basicairdata).
 Design Requirements lead the development of a project, we are open to new suggestions and new feature requirements. We will post our team requirements as we proceed. Comments and argumentation are welcome.
 
 ## Goal of ADC
