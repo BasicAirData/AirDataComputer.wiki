@@ -45,7 +45,7 @@ SD card on board
 
 ##### Pneumatic connection
 
-Push-in fittings.
+Push-in fittings or simple nipple connection. User selectable.
 
 ##### Power
 
