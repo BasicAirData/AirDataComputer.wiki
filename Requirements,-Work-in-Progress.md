@@ -67,7 +67,7 @@ Push-in fittings.
 
 Airspeed range 10 to 80 km /h.
 
-#### 3. Heating, Ventilation, & Air Conditioning
+## Heating, Ventilation, & Air Conditioning
 
 ##### Measurements required 
 
