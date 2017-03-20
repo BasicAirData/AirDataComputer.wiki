@@ -1,14 +1,14 @@
 ## Requirements for the next release of ADC, work in progress
 [Mailing list is the best way to interact](http://vps139588.ovh.net/cgi-bin/mailman/listinfo/basicairdata).
-Design Requirements lead the development of a project, we are open to new suggestions and new feature requirements. We will post our team requirements as we proceed. Comments and argumentation are welcome.
+Design Requirements lead the development of a project, we are open to new suggestions and new feature requirements. We will post our team requirements as we proceed. Comments are welcome.
 
-## Goal of ADC
+## Goal of Air Data Computer
 
-The design should be DIY oriented and the unit should be reconfigurable to be able to cope with multiple basic applications. The requirements will be grouped here below ordered by application type as they pop up. Check this list of [basic applications](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/applications.md).
+The design should be DIY oriented and the unit should be reconfigurable to be able to cope with multiple basic applications. We should decrease further the work needed to build a unit. The requirements will be grouped here below ordered by application type as they pop up. Check this list of [basic applications](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/applications.md).
 
 ## General layout
 
-The ADC will be connected with two pneumatic connections to a pitot-static probe. Outside temperature sensor will be secured to the ADC with a removable connector. Power will be supplied by a battery or by a USB cable. Communication is provided via USB link or by a Bluetooth connection. All the sensor data computation will be carried out within the onboard MCU. The unit can save data on a SD board.
+The ADC will be connected with two pneumatic connections to a Pitot-Static probe. Outside temperature sensor will be secured to the ADC with a removable connector. Power will be supplied by a battery or by a USB cable. Communication is provided via USB link or by a Bluetooth connection. All the sensor data computation will be carried out within the onboard MCU. The unit can save data on a SD board.
 
 ### RC/Miniature aircraft/Telemetry/Airborne/Bicycle
 
@@ -17,8 +17,8 @@ The ADC will be connected with two pneumatic connections to a pitot-static probe
 ##### Special requirements
 
 * Sensors should be pluggable. That will be useful for sensor calibration and replacement. Sensors substitution allow to handle custom airspeed ranges or to achieve better accuracy.
-*  Mounting tabs compatible with RC servo mounts.
-* Pitot-static probe should be Basic Air Data type
+* Mounting tabs compatible with RC servo mounts.
+* Usable Pitot-Static probe should be Basic Air Data type or third party
 * Printed Circuit board design open and free
 * Enclosure 3D model open and free
 
