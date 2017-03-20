@@ -68,4 +68,5 @@ Airspeed range 10 to 80 km /h.
 ##### Measurements required 
 
 Airspeed within piping. Range 0.5 to 4 m/s.
-Flow rate calculation
+
+For flow rate calculation a temperature measurement in required.
