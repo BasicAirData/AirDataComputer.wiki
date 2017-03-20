@@ -57,6 +57,11 @@ The unit data should be integrated seamlessly with GPS Logger app data.
 
 Push-in fittings.
 
+##### Power
+
+Battery powered, through USB connection is a plus. 
+Data transmission current drain under 80 mA.
+
 ##### Over all cost
 
 100 Eur
