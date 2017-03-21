@@ -25,7 +25,7 @@ The ADC will be connected with two pneumatic connections to a Pitot-Static probe
 ##### Measurements required
 
 * Airspeed, the reference range is 40 to 200 km/h (10.5 to 55 m/s).
-Required accuracy is better than 0.5 m/s at 5.5 m/s.
+Required accuracy is better than 0.5 m/s at 10.5 m/s.
 * To calculate the true air speed the measurement of outside temperature and static pressure are necessary. The static pressure will be used also to calculate the barometric altitude. Barometric altitude error should be 0.5 m at sea level.
 * Necessary sensors: 1x Differential pressure sensor (102 Pa to 1850 Pa) - 1x Absolute pressure  sensor (110000 Pa to 63000 Pa, to accommodate -800 MSL to 4000 MSL) - 1x External temperature sensor (-25°C to 60°C). Accuracy 0.5 degree Kelvin (is that [one](http://www.watterott.com/media/files_public/nrftibihkd/TMP35_36_37.pdf) ok?)
 * Sensors sample rate 50Hz
