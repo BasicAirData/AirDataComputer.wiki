@@ -1,4 +1,4 @@
-# Air Data Computer
+# Air Data Computer s
 #### [Website](http://www.basicairdata.eu/projects/airdatacomputer/), [Assembly tutorial](http://www.basicairdata.eu/projects/airdatacomputer/amaranth-i2-assembly-tutorial/)
 ![ADC Amaranth i2](http://www.basicairdata.eu/wp-content/gallery/amaranth-i2-updated-pictures/IMGP5062.jpg)
 ## What is Basic Air Data Computer?
