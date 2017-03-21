@@ -1,6 +1,6 @@
 [Amaranth i2 Assembly tutorial](http://www.basicairdata.eu/projects/airdatacomputer/amaranth-i2-assembly-tutorial/)
 
-[ADC Library](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/Documentation/AirDC.pdf)
+[Air Data Library](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/Documentation/Air%20Data%20Library.pdf)
 
 [Communication Protocol](https://github.com/BasicAirData/AirDataComputer/wiki/Communication)
 
