@@ -1,5 +1,5 @@
 # Air Data Computer
-Current ADC release : Asgard
+Release under development : Asgard
 
 ## Status
 Work in progress, call for requirements. Requirements phase will close at the end of June.
