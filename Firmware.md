@@ -4,7 +4,7 @@ Complete firmware specs, complete firmware :-)
 ## Firmware
 [Use Case Receive Data Periodically](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Receive%20Data%20Periodically.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2FBasicAirData%2FAirDataComputer%2Fmaster%2FSoftware%2FAsgard%2FDocumentation%2FFirmware%2FDiagram%2FReceive%2520Data%2520Periodically.xml)
 
-![Use Case Receive Data Periodically](https://github.com/BasicAirData/AirDataComputer/tree/master/Software/Asgard/Documentation/Firmware/Diagram/Receive%20Data%20Periodically.jpg)
+![Use Case Receive Data Periodically](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/Asgard/Documentation/Firmware/Diagram/Receive%20Data%20Periodically.jpg)
 
 [Use Case Configuration](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Use%20Case%20Configuration.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2FBasicAirData%2FAirDataComputer%2Fmaster%2FSoftware%2FAsgard%2FDocumentation%2FFirmware%2FDiagram%2FUse%2520Case%2520Configuration.xml)
 
