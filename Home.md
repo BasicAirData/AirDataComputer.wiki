@@ -5,7 +5,7 @@ Current ADC release have not an official name yet.
 Work in progress, call for requirements. Requirements phase will close at the end of June.
 
 ## Former released ADC archive
-Not all the past used materiale have an online archive
+Not all the past released ADCs are properly documented
 * [Amaranth i2 related material](https://github.com/BasicAirData/AirDataComputer/wiki/Home-Amaranth-i2)
 
 ## What is Basic Air Data Computer?
