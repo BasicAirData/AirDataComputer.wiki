@@ -1,3 +1,3 @@
 ## Current Architecture
 [Editable Layout](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Architecture.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2FBasicAirData%2FAirDataComputer%2Fmaster%2FSoftware%2FAsgard%2FDocumentation%2FFirmware%2FDiagram%2FArchitecture.xml)
-![Amaranth i2 Architecture](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/Asgard/Documentation/Firmware/Architecture.png)
+![Amaranth i2 Architecture](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/Asgard/Documentation/Firmware/Diagram/Architecture.png)
