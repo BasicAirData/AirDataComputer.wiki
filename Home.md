@@ -6,7 +6,7 @@ Work in progress, call for requirements. Requirements phase will close at the en
 
 ## Former released ADC archive
 Not all the past used materiale have an online archive
-* [Amaranth i2](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/home_amaranth-i2.md)
+* [Amaranth i2 related material](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/home_amaranth-i2.md)
 
 ## What is Basic Air Data Computer?
 The basic air data computer, [ADC](https://en.wikipedia.org/wiki/Air_data_computer), uses data from different sensors, for example, pressure sensors and temperature sensors to derivate air data. On a plane, we may desire to know the outside air temperature and true airspeed. ADC has used also in nonflight-related applications, a [shortlist here](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/applications.md). In such applications, the ADC can calculate air physics parameters, air speed, and flow rate. Basic Air Data project provided open and free designs for probes to be used with ADC, for example, the [pitot-static tube](http://www.basicairdata.eu/knowledge-center/design/pitot-static-probe/).
