@@ -3,6 +3,9 @@
 ![ADC Amaranth i2](http://www.basicairdata.eu/wp-content/gallery/amaranth-i2-updated-pictures/IMGP5062.jpg)
 
 ## Current status
+### TRL 9
+### Released
+
 We have sure notice of only a few ADCs built following basic air data design. Some people is using basic air data probes. Our challenge is to provide a DIY oriented designs with remarkable accuracy.
 
 ## Macro Topics 
