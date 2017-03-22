@@ -2,5 +2,5 @@
 
 [Air Data Library](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/i2/Documentation/Air%20Data%20Library.pdf)
 
-[Communication Protocol](https://github.com/BasicAirData/AirDataComputer/wiki/Communication)
+[Communication Protocol](https://github.com/BasicAirData/AirDataComputer/wiki/Communication-i2)
 
