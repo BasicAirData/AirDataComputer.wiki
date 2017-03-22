@@ -6,7 +6,7 @@
 ### TRL 9
 ### Released
 
-We have sure notice of only a few ADCs built following basic air data design. Some people is using basic air data probes. Our challenge is to provide a DIY oriented designs with remarkable accuracy.
+We have sure notice of only a few ADCs built following basic air data design. We've received some feedback and we will incorporate that experience into the new ADC release.
 
 ## Macro Topics 
 
