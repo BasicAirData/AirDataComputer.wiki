@@ -1,7 +1,8 @@
 # Air Data Computer
 Current ADC release have not an official name yet.
+
 ##Status
-Work in progress, call for requirements
+Work in progress, call for requirements. Requirements phase will close at the end of June.
 
 ## Former released ADC archive
 Not all the past used materiale have an online archive
