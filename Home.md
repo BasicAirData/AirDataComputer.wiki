@@ -1,5 +1,5 @@
-# Air Data Computer
-Release under development : Asgard
+# Asgard Air Data Computer
+Release under active development
 
 ## Status
 Work in progress, call for requirements. Requirements phase will close at the end of June.
