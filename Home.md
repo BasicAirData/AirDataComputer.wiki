@@ -17,7 +17,7 @@ Basic Air Data Project have his roots in a series of practical experiences with 
 
 ## Topics to develop
 
-### Desing Requirements
+### Design Requirements
  [Requirements](https://github.com/BasicAirData/AirDataComputer/wiki/Requirements)
 
 ### Air Data Computer
