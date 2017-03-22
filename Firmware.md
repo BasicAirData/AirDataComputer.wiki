@@ -12,20 +12,20 @@ Complete firmware specs, complete firmware :-)
 
 [Send Air Data Activity](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Send%20Air%20Data.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2FBasicAirData%2FAirDataComputer%2Fmaster%2FSoftware%2FAsgard%2FDocumentation%2FFirmware%2FDiagram%2FSend%2520Air%2520Data.xml)
 
-![Send Air Data Activity](https://github.com/BasicAirData/AirDataComputer/tree/master/Software/Asgard/Documentation/Firmware/Diagram/Send%20Air%20Data.jpg)
+![Send Air Data Activity](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/Asgard/Documentation/Firmware/Diagram/Send%20Air%20Data.jpg)
 
 [Acquire Sensors Data](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Acquire%20Sensors%20Data.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2FBasicAirData%2FAirDataComputer%2Fmaster%2FSoftware%2FAsgard%2FDocumentation%2FFirmware%2FDiagram%2FAcquire%2520Sensors%2520Data.xml)
 
-![Acquire Sensors Data](https://github.com/BasicAirData/AirDataComputer/tree/master/Software/Asgard/Documentation/Firmware/Diagram/Acquire%20Sensors%20Data.jpg)
+![Acquire Sensors Data](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/Asgard/Documentation/Firmware/Diagram/Acquire%20Sensors%20Data.jpg)
 
 [Store Data Activity](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Store%20Data.xml#Uhhttps%3A%2F%2Fraw.githubusercontent.com%2FBasicAirData%2FAirDataComputer%2Fmaster%2FSoftware%2FAsgard%2FDocumentation%2FFirmware%2FDiagram%2FStore%2520Data.xml)
 
-![Store Data](https://github.com/BasicAirData/AirDataComputer/tree/master/Software/Asgard/Documentation/Firmware/Diagram/Store%20Data.jpg)
+![Store Data](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/Asgard/Documentation/Firmware/Diagram/Store%20Data.jpg)
 
 [Compute Air Data](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Compute%20Air%20Data.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2FBasicAirData%2FAirDataComputer%2Fmaster%2FSoftware%2FAsgard%2FDocumentation%2FFirmware%2FDiagram%2FCompute%2520Air%2520Data.xml)
 
-![Compute Air Data](https://github.com/BasicAirData/AirDataComputer/tree/master/Software/Asgard/Documentation/Firmware/Diagram/Compute%20Air%20Data.jpg)
+![Compute Air Data](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/Asgard/Documentation/Firmware/Diagram/Compute%20Air%20Data.jpg)
 
 [Configuration](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Configuration.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2FBasicAirData%2FAirDataComputer%2Fmaster%2FSoftware%2FAsgard%2FDocumentation%2FFirmware%2FDiagram%2FConfiguration.xml)
 
-![Configuration](https://github.com/BasicAirData/AirDataComputer/tree/master/Software/Asgard/Documentation/Firmware/Diagram/Configuration.jpg)
+![Configuration](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/Asgard/Documentation/Firmware/Diagram/Configuration.jpg)
