@@ -1,6 +1,4 @@
-All the documents are continuosly updated
-
-[Amaranth i2 Assembly tutorial](http://www.basicairdata.eu/projects/airdatacomputer/amaranth-i2-assembly-tutorial/)
+All the documents are continuously updated
 
 [Air Data Library](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/Documentation/Air%20Data%20Library.pdf)
 
