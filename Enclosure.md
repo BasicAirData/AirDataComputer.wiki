@@ -4,3 +4,7 @@
 
 Which software to use?
 A free software? Is Freecad usable?
+
+Under test 
+* Freecad
+* Sketchup
