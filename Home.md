@@ -35,6 +35,7 @@ Basic Air Data Project have his roots in a series of practical experiences with 
 
 ### [Electronics](https://github.com/BasicAirData/AirDataComputer/wiki/Electronics)
 ### [Enclosure](https://github.com/BasicAirData/AirDataComputer/wiki/Enclosure)
+### [Required Tools](https://github.com/BasicAirData/AirDataComputer/wiki/tools)
 
 ### [Software, Build Test, Unit testing](https://github.com/BasicAirData/AirDataComputer/wiki/Software)
 ### [Support](https://github.com/BasicAirData/AirDataComputer/wiki/Support)
