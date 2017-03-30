@@ -23,6 +23,7 @@ Basic Air Data Project have his roots in a series of practical experiences with 
 ### Air Data Computer
 * [Standard Applications](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/applications.md)
 * [Architecture](https://github.com/BasicAirData/AirDataComputer/wiki/Architecture)
+* [Assembly Procedure](https://github.com/BasicAirData/AirDataComputer/wiki/Assembly-Procedure)
 
 ### Calibration and data reduction
 * [Static Calibration](https://github.com/BasicAirData/StaticPitotCalibrator)
