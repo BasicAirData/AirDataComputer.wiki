@@ -1,6 +1,7 @@
 ## ToDo
 Complete firmware specs, complete firmware :-)
-
+## c curve 8 mm Probe
+![c curve](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/Asgard/Documentation/Miscellaneous/coefficient%20of%20calibration%20line.svg)
 ## Firmware
 [Use Case Receive Data Periodically](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Receive%20Data%20Periodically.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2FBasicAirData%2FAirDataComputer%2Fmaster%2FSoftware%2FAsgard%2FDocumentation%2FFirmware%2FDiagram%2FReceive%2520Data%2520Periodically.xml)
 
