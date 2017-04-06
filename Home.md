@@ -24,7 +24,8 @@ Basic Air Data Project have his roots in a series of practical experiences with 
 * [Standard Applications](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/applications.md)
 * [Architecture](https://github.com/BasicAirData/AirDataComputer/wiki/Architecture)
 * [Assembly Procedure](https://github.com/BasicAirData/AirDataComputer/wiki/Assembly-Procedure)
-
+### Bread Board Circuit and Microcontroller Test
+[Log book of circuit test](https://github.com/BasicAirData/AirDataComputer/wiki/Bread-Board)
 ### Calibration and data reduction
 * [Static Calibration](https://github.com/BasicAirData/StaticPitotCalibrator)
 * [In-flight Calibration](https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20100002809.pdf)
