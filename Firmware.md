@@ -1,5 +1,6 @@
 ## ToDo
 Complete firmware specs, complete firmware :-)
+[Hw test code and preliminary firmware](https://github.com/BasicAirData/AirDataComputer/tree/master/Software/Asgard/Microcontroller)
 ## c curve, BAD 8 mm Probe
 ![c curve](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/Asgard/Documentation/Miscellaneous/curvec.png)
 ## Firmware
