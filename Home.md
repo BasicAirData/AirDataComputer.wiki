@@ -2,7 +2,7 @@
 Release under active development
 
 ## Status
-Work in progress, call for requirements. Requirements phase will close at the end of June.
+[Check status here.](http://www.basicairdata.eu/blog/panorama/asgard-air-data-computer/)
 
 ## Former released ADC archive
 Not all the past released ADCs are documented
