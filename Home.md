@@ -19,7 +19,6 @@ Basic Air Data Project have his roots in a series of practical experiences with 
 
 ### Design Requirements
 * [Requirements](https://github.com/BasicAirData/AirDataComputer/wiki/Requirements)
-* [Angle of Attack Requirements](https://github.com/BasicAirData/AirDataComputer/wiki/AOARequirements)
 
 ### Air Data Computer
 * [Standard Applications](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/applications.md)
