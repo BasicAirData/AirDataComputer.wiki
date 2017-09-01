@@ -21,7 +21,7 @@ Basic Air Data Project have his roots in a series of practical experiences with 
 * [Requirements](https://github.com/BasicAirData/AirDataComputer/wiki/Requirements)
 
 ### Air Data Computer
-* [Standard Applications](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/applications.md)
+* [Standard Applications](http://www.basicairdata.eu/projects/air-data-systems/air-data-systems-applications/)
 * [Architecture](https://github.com/BasicAirData/AirDataComputer/wiki/Architecture)
 * [Assembly Procedure](https://github.com/BasicAirData/AirDataComputer/wiki/Assembly-Procedure)
 ### Breadboard Circuit and Microcontroller Test
