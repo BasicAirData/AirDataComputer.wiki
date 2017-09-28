@@ -2,7 +2,7 @@
 Release under active development
 
 ## Status
-[Check status here.](http://www.basicairdata.eu/blog/panorama/asgard-air-data-computer/)
+[Check status here.](http://www.basicairdata.eu/projects/airdatacomputer/)
 
 ## Former released ADC archive
 Not all the past released ADCs are documented
