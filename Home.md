@@ -1,5 +1,4 @@
 # Asgard Air Data Computer
-Release under active development
 
 ## [Website](http://www.basicairdata.eu/projects/airdatacomputer/)
 
