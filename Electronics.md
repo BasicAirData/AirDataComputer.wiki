@@ -1,6 +1,6 @@
 ## Electronics
 
-The first thing to define is the MCU. We've bought few Teensy v3.6 with pre-soldered headers, we should test the new board ASAP. One appealing difference with 3.1/3.2 Teensy is the presence of an SD card reader on the MCU board. Any alternative is welcome!
+![Schematics](https://github.com/BasicAirData/AirDataComputer/blob/master/Hardware/Asgard/kicad/Schematics/Schematics.pdf)
 
 Follow the [link](http://www.basicairdata.eu/projects/airdatacomputer/asgard-adc/asgard-adc-on-breadboard/) to sneak peak the breadboard assembly.
 
