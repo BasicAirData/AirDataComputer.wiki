@@ -3,7 +3,7 @@ Design Requirements lead the development of a project, we are open to new sugges
 
 ## Goal of Air Data Computer design
 
-The design should be DIY oriented and the unit should be reconfigurable to be able to cope with multiple basic applications. We should decrease further the work needed to build a unit. The requirements will be grouped here below ordered by application type. Check this list of [basic applications](https://github.com/BasicAirData/AirDataComputer/blob/master/Software/applications.md).
+The design should be DIY oriented and the unit should be reconfigurable to be able to cope with multiple basic applications. We should decrease further the work needed to build a unit. The requirements will be grouped here below ordered by application type. Check this list of [basic applications](http://www.basicairdata.eu/projects/air-data-systems/air-data-systems-applications/).
 
 ## General layout
 
