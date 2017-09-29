@@ -1,6 +1,6 @@
-### Current Overall Assembly Time is Two Hours
+### [Assembly procedure and time](http://www.basicairdata.eu/projects/airdatacomputer/asgard-adc/assembly-adc-asgard/)
 
-### Pitot probe assembly
+### Pitot probe assembly, brief insight
 To use the ADC for airspeed measurement you will need a Pitot-Static probe. [Refer to home site.](http://www.basicairdata.eu/projects/pitot-probe/)
 The overall cost of the material needed to build a single Pitot is low, at the contrary, the shipment cost impact is pretty high. For the sake of simplicity let's make some rough estimate of the cost to complete a single Pitot-Static probe.Work hypotheses are that we are in DIY environment. Labor cost will be assumed free(!), tools cost is assumed to be diluted among a long DIY carrier (free!).
 
