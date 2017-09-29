@@ -1,8 +1,8 @@
 ## Electronics
 
-![Schematics](https://github.com/BasicAirData/AirDataComputer/blob/master/Hardware/Asgard/kicad/Schematics/Schematics.pdf)
+[Schematics](https://github.com/BasicAirData/AirDataComputer/blob/master/Hardware/Asgard/kicad/Schematics/Schematics.pdf)
 
-Follow the [link](http://www.basicairdata.eu/projects/airdatacomputer/asgard-adc/asgard-adc-on-breadboard/) to sneak peak the breadboard assembly.
+[Process from the breadboard to the prototype](http://www.basicairdata.eu/projects/airdatacomputer/asgard-adc/asgard-adc-on-breadboard/)
 
 ## Software to test the ADC assembly
 
