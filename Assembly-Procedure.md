@@ -1,4 +1,4 @@
-### Here we need a detailed procedure with timing for each operation
+### Current Overall Assembly Time is Two Hours
 
 ### Pitot probe assembly
 To use the ADC for airspeed measurement you will need a Pitot-Static probe. [Refer to home site.](http://www.basicairdata.eu/projects/pitot-probe/)
