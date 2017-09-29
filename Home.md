@@ -1,6 +1,6 @@
 # Asgard Air Data Computer
 
-## [Website](http://www.basicairdata.eu/projects/airdatacomputer/)
+## [Website, former release material is stored here](http://www.basicairdata.eu/projects/airdatacomputer/)
 
 ## What is a Basic Air Data Computer?
 The basic air data computer, [ADC](https://en.wikipedia.org/wiki/Air_data_computer), uses data from different sensors, for example, pressure sensors and temperature sensors to derivate air data. On a plane, we may desire to know the outside air temperature and true airspeed. ADC has been used also in nonflight-related applications, a [shortlist here](http://www.basicairdata.eu/projects/air-data-systems/air-data-systems-applications/). In such applications, the ADC can calculate air physics parameters, air speed, and flow rate. Basic Air Data project provided open and free designs for probes to be used with ADC, for example, the [pitot-static tube](http://www.basicairdata.eu/knowledge-center/design/pitot-static-probe/).
@@ -10,7 +10,7 @@ Many prototypes have been manufactured. The project is open and based on free co
 Basic Air Data Project have his roots in a series of practical experiences with different kinds of air data probes. Flying platforms were small RC, hobby grade planes, and helicopters; we go back to 2005. The original genuine objective was the measurement of true airspeed, the angle of attack, and the angle of sideslip. Initially, the probes were built with brass piping, BIC pens, and every commonly available raw material. As time passed the probes evolved and calibration methods too. After a while, the project entered a phase of knowledge transfer. A handful of people jumped into the project and started to programmatical publish and reorder material about air data measurement.
 
 ## DIYers
-
+### [Assembly Procedure](https://github.com/BasicAirData/AirDataComputer/wiki/Assembly-Procedure)
 ### [Communication](https://github.com/BasicAirData/AirDataComputer/wiki/Communication)
 
 ### [Electronics](https://github.com/BasicAirData/AirDataComputer/wiki/Electronics)
