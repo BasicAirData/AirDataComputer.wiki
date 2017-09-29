@@ -1,4 +1,4 @@
-### [Assembly procedure and time](http://www.basicairdata.eu/projects/airdatacomputer/asgard-adc/assembly-adc-asgard/)
+### [ADC Assembly procedure and time](http://www.basicairdata.eu/projects/airdatacomputer/asgard-adc/assembly-adc-asgard/)
 
 ### Pitot probe assembly, brief insight
 To use the ADC for airspeed measurement you will need a Pitot-Static probe. [Refer to home site.](http://www.basicairdata.eu/projects/pitot-probe/)
