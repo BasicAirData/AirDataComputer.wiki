@@ -9,6 +9,15 @@ Many prototypes have been manufactured. The project is open and based on free co
 ## Basic Air Data project Intro
 Basic Air Data Project have his roots in a series of practical experiences with different kinds of air data probes. Flying platforms were small RC, hobby grade planes, and helicopters; we go back to 2005. The original genuine objective was the measurement of true airspeed, the angle of attack, and the angle of sideslip. Initially, the probes were built with brass piping, BIC pens, and every commonly available raw material. As time passed the probes evolved and calibration methods too. After a while, the project entered a phase of knowledge transfer. A handful of people jumped into the project and started to programmatical publish and reorder material about air data measurement.
 
+### [Communication](https://github.com/BasicAirData/AirDataComputer/wiki/Communication)
+
+### [Electronics](https://github.com/BasicAirData/AirDataComputer/wiki/Electronics)
+### [Enclosure](https://github.com/BasicAirData/AirDataComputer/wiki/Enclosure)
+### [Required Tools](https://github.com/BasicAirData/AirDataComputer/wiki/Required-Tools)
+
+### [Software, Build Test, Unit testing](https://github.com/BasicAirData/AirDataComputer/wiki/Software)
+### [Support](https://github.com/BasicAirData/AirDataComputer/wiki/Support)
+
 ## Topics to develop
 
 ### Design Requirements
@@ -25,11 +34,3 @@ Basic Air Data Project have his roots in a series of practical experiences with 
 * [In-flight Calibration](https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20100002809.pdf)
 * [Data Reduction Interface](https://github.com/BasicAirData/AirDataComputer/wiki/Data-Reduction-Interface)
 
-### [Communication](https://github.com/BasicAirData/AirDataComputer/wiki/Communication)
-
-### [Electronics](https://github.com/BasicAirData/AirDataComputer/wiki/Electronics)
-### [Enclosure](https://github.com/BasicAirData/AirDataComputer/wiki/Enclosure)
-### [Required Tools](https://github.com/BasicAirData/AirDataComputer/wiki/Required-Tools)
-
-### [Software, Build Test, Unit testing](https://github.com/BasicAirData/AirDataComputer/wiki/Software)
-### [Support](https://github.com/BasicAirData/AirDataComputer/wiki/Support)
