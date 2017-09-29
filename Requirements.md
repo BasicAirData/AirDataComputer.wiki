@@ -1,5 +1,4 @@
 ## Requirements for the next release of Asgard ADC [Closed]
-[Mailing list is the best way to interact](http://vps139588.ovh.net/cgi-bin/mailman/listinfo/basicairdata).
 Design Requirements lead the development of a project, we are open to new suggestions and new feature requirements. We will post our team requirements as we proceed. Comments are welcome.
 
 ## Goal of Air Data Computer design
