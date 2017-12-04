@@ -1,9 +1,7 @@
 # Asgard Air Data Computer
 
-## [Website, former release material is stored here](http://www.basicairdata.eu/projects/airdatacomputer/)
-
 ## What is a Basic Air Data Computer?
-The basic air data computer, [ADC](https://en.wikipedia.org/wiki/Air_data_computer), uses data from different sensors, for example, pressure sensors and temperature sensors to derivate air data. On a plane, we may desire to know the outside air temperature and true airspeed. ADC has been used also in nonflight-related applications, a [shortlist here](http://www.basicairdata.eu/projects/air-data-systems/air-data-systems-applications/). In such applications, the ADC can calculate air physics parameters, air speed, and flow rate. Basic Air Data project provided open and free designs for probes to be used with ADC, for example, the [pitot-static tube](http://www.basicairdata.eu/knowledge-center/design/pitot-static-probe/).
+The basic air data computer, [ADC](http://www.basicairdata.eu/projects/airdatacomputer/)), uses data from different sensors, for example, pressure sensors and temperature sensors to derivate air data. On a plane, we may desire to know the outside air temperature and true airspeed. ADC has been used also in nonflight-related applications, a [shortlist here](http://www.basicairdata.eu/projects/air-data-systems/air-data-systems-applications/). In such applications, the ADC can calculate air physics parameters, air speed, and flow rate. Basic Air Data project provided open and free designs for probes to be used with ADC, for example, the [pitot-static tube](http://www.basicairdata.eu/knowledge-center/design/pitot-static-probe/).
 Many prototypes have been manufactured. The project is open and based on free contributions.
 
 ## Basic Air Data project Intro
